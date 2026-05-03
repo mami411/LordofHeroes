@@ -1,0 +1,16 @@
+
+> card-battle-frontend@0.1.0 dev
+> vite --host 127.0.0.1 --port 5173 --strictPort
+
+
+  [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m268[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m5173[22m/[39m
+[2m04:24:20[22m [36m[1m[vite][22m[39m [32mvite.config.js changed, restarting server...[39m
+[2m04:24:20[22m [36m[1m[vite][22m[39m server restarted.
+[2m04:36:42[22m [36m[1m[vite][22m[39m [32mvite.config.js changed, restarting server...[39m
+[2m04:36:42[22m [36m[1m[vite][22m[39m server restarted.
+[2m04:36:47[22m [36m[1m[vite][22m[39m [32mvite.config.js changed, restarting server...[39m
+[2m04:36:47[22m [36m[1m[vite][22m[39m server restarted.
+[2m04:36:49[22m [36m[1m[vite][22m[39m [32mvite.config.js changed, restarting server...[39m
+[2m04:36:49[22m [36m[1m[vite][22m[39m server restarted.

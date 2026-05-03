@@ -1,0 +1,2 @@
+[33m
+Unable to interop `export * from "@stellar/stellar-sdk"` in C:/Users/Muhammet KURT/Desktop/hackathon/ilk-projem/frontend/src/lib/taverna_contract/dist/index.js, this may lose module exports. Please export "@stellar/stellar-sdk" as ESM or use named exports instead, e.g. `export { A, B } from "@stellar/stellar-sdk"`[39m

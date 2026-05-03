@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/lib/config.ts","./src/lib/contract.ts","./src/lib/freighter.ts","./src/lib/stellar.ts","./src/lib/types.ts","./src/lib/taverna_contract/dist/index.d.ts","./src/lib/taverna_contract/src/index.ts","./src/pages/loginpage.tsx"],"version":"5.9.3"}

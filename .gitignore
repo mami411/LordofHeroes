@@ -1,0 +1,12 @@
+# Rust's output directory
+target
+test_snapshots
+**/test_snapshots
+node_modules
+dist
+.env
+frontend/.env
+
+# Local settings
+.soroban
+.stellar
